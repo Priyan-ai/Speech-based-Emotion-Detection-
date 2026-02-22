@@ -1,0 +1,8 @@
+tensorflow
+librosa
+numpy==2.3.0
+pandas
+scikit-learn
+streamlit
+matplotlib
+flask-cors
